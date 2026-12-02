@@ -1,20 +1,21 @@
 {
   "body": {
     "v": 1,
-    "issued": "2026-11-25T12:30:53.558Z",
+    "issued": "2026-12-02T07:00:08.217Z",
     "servers": [
       {
         "url": "wss://sixtyhertz.oalindustries.me",
         "name": "Main",
         "proto": [
           1,
-          1
+          2
         ]
       }
     ],
     "notice": "",
-    "latest": "1.4.4"
+    "latest": "2.0.0",
+    "downloadUrl": "https://tastelessbeast.itch.io/sixty-hertz"
   },
-  "sig": "2up8cG1aDbpU8KLLYLU+rgBZYD1vfBFk7MuIrZC8KGSTXhqJKTrPmwaka4d7sZg8r51w112wUR6I2hHv2hV8Cg==",
+  "sig": "RbdznSMEwPcfclO03nxtD3nTzFNDlX+9/4yP5JTP/Vk3YHDgEn1xGTLhjZl6u1ei1LTxFPnoLeEtRbUB7qZzBA==",
   "kid": 0
 }
