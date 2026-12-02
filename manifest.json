@@ -1,9 +1,9 @@
 {
   "body": {
     "v": 1,
-    "issued": "2026-12-02T07:00:10.820Z",
+    "issued": "2026-12-02T09:59:19.897Z",
     "version": "2.0.0",
-    "build": "2039d0d186",
+    "build": "ada464a50b",
     "shell": 1,
     "downloadUrl": "https://tastelessbeast.itch.io/sixty-hertz",
     "files": {
@@ -12,8 +12,8 @@
         "size": 42687
       },
       "/index.html": {
-        "sha256": "9aedc61310dc6642fe039f0d2ba8ec474e40836353e3aa7596b71f214befc4bc",
-        "size": 26357
+        "sha256": "4e5d2d476f10537cc0f2d3d0fba893be6e27fdcbe13d72f6caa59fcd501cd7e7",
+        "size": 26356
       },
       "/js/audio.js": {
         "sha256": "033e939202d6dd7edbc1bf7b37a5598fec483e3228a29ec77d35bda6ca173a8e",
@@ -188,7 +188,7 @@
         "size": 299
       },
       "/meta.json": {
-        "sha256": "af22394b136fce62c3ecd0f642ba6ad1f7e45dd7e8631b01aa5a83177e57abe7",
+        "sha256": "9ec8b64147d7ed09a70ceae9a76301b62aebe09a6cef6825a6053931d4bddc8c",
         "size": 476
       },
       "/models/bond.glb": {
@@ -441,6 +441,6 @@
       }
     }
   },
-  "sig": "W8tVbksQJJ0eFXglIQsW7ZqVMCYGOVmVTmFEIUKcV1C3UWkWB5MsYZ3HKK0Cp3GTWdgWnOwgZCnWSySgiCx7Cg==",
+  "sig": "sDbGAg260s+ZwbvkiDtmZGSPCKJ3c8elwYOnprW3sR2lnFkT+MdwpRs/bWZI8vqLnWyj/JKO1W4PkZXmq3nkDw==",
   "kid": 0
 }
