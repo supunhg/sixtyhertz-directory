@@ -1,23 +1,23 @@
 {
   "body": {
     "v": 1,
-    "issued": "2026-12-02T09:59:19.897Z",
-    "version": "2.0.0",
-    "build": "ada464a50b",
+    "issued": "2026-12-07T07:14:47.792Z",
+    "version": "2.0.2",
+    "build": "9a1830da5d",
     "shell": 1,
     "downloadUrl": "https://tastelessbeast.itch.io/sixty-hertz",
     "files": {
       "/css/style.css": {
-        "sha256": "1f493afada6c3fa49624d2fdcd1b165901921acae09a8e521d4c559b28d5aa99",
-        "size": 42687
+        "sha256": "94e518c1f9f98fdfc19f512f4cfa4fb8886d3a2d6bdc0b614451abee55ac0858",
+        "size": 42871
       },
       "/index.html": {
-        "sha256": "4e5d2d476f10537cc0f2d3d0fba893be6e27fdcbe13d72f6caa59fcd501cd7e7",
-        "size": 26356
+        "sha256": "5b8616a310353b2206eca5a04226d10f5e10ce7e138d52f4b1e8861f316a58dc",
+        "size": 28092
       },
       "/js/audio.js": {
-        "sha256": "033e939202d6dd7edbc1bf7b37a5598fec483e3228a29ec77d35bda6ca173a8e",
-        "size": 88907
+        "sha256": "c1a0de3b53a0241326ddc8e89376c694e9655abfb650ea96bb2ac64332f86447",
+        "size": 89706
       },
       "/js/avatars.js": {
         "sha256": "7cff9340e08184a85ad4bcf6f9476fad3450984df7cab3b5976876c53e888001",
@@ -44,12 +44,12 @@
         "size": 14339
       },
       "/js/entity.js": {
-        "sha256": "c6eda54a4a1eb30420019050f59aa299094a5fc1659cf6b607b24ee1b9562033",
-        "size": 50570
+        "sha256": "b18e4eb055e053d2f36747bf1032546780d25a066ca035b9365dc2e2f48cbbb3",
+        "size": 50571
       },
       "/js/forest.js": {
-        "sha256": "8a8d4e6cce9b479f8686a2742df2a01418ead056ba8862d0d1ba58fb1c9cba96",
-        "size": 56428
+        "sha256": "3bff19c423f61ffb0a244ac119cda22c966a0f3fa71eaf03653d986ad7733264",
+        "size": 56664
       },
       "/js/gear.js": {
         "sha256": "53a19ab8bb8db857d3427f3b0b09fc2c218ee1b1207fde570ea3d9646ff493c8",
@@ -60,8 +60,8 @@
         "size": 17060
       },
       "/js/input.js": {
-        "sha256": "c7d9a6cdc43407eaeda801e8ee8f77cf043524e9066f512726baf6b945bbb96f",
-        "size": 4448
+        "sha256": "eb380c43f67c4bbcbfeb78fc8908183318bb098c7a0a1f7c0619cd1c19338871",
+        "size": 4663
       },
       "/js/kicks.js": {
         "sha256": "13097494f507e833b8572c68943ace84f690d6434334c180f77e77f696454f36",
@@ -96,8 +96,8 @@
         "size": 6187
       },
       "/js/main.js": {
-        "sha256": "dac2df24ab158fa56c3853d43ceaadd8b7cbaa30e659722916604d9797a7d7b9",
-        "size": 174243
+        "sha256": "75963f94ffe7ee6478a1640304b5f135ac92384361848169da2a83d69bc1c06c",
+        "size": 176731
       },
       "/js/mimic-worklet.js": {
         "sha256": "ab2a867806353c4d2fb2e28897b90576ef06e7cd8f8d8a3f557f27d42ba4f106",
@@ -108,8 +108,8 @@
         "size": 10380
       },
       "/js/net.js": {
-        "sha256": "bef0d9c473d775e16bf01c291b52bc53cbbdaa162c7f66ee5c87f3523480aec1",
-        "size": 5595
+        "sha256": "75651e30a7a292a90080eb732b28442a630b769fb94cbc49a6567199a9f03ec2",
+        "size": 6009
       },
       "/js/pages.js": {
         "sha256": "5a0a127812d199a30070b4552caa8f29690036bd81b30a6b816172dbebf5748c",
@@ -135,6 +135,10 @@
         "sha256": "10291f53d56570943c83f927ed5224a72c7ea993dc112e9e9e8ff814bded0656",
         "size": 26673
       },
+      "/js/round.js": {
+        "sha256": "b98653ae9a48ddcf54519d65911981520a2aee04a26d6814e6c8d4c21870073f",
+        "size": 1829
+      },
       "/js/senses.js": {
         "sha256": "5c55886b94933e46e005ffd127ef7a8e95ce1ef7765c99dbe736a68e82b3ef83",
         "size": 2158
@@ -152,28 +156,28 @@
         "size": 7061
       },
       "/js/tips.js": {
-        "sha256": "d77ea93c0fa9b2d031b019fbca2584da369a4e33c287f7706735cb0993a4eeb5",
-        "size": 4126
+        "sha256": "ded794902b08d3333bd1086c64fa739ce94d9a0ee0d8a8da099cd8d260336cbe",
+        "size": 4184
       },
       "/js/touch.js": {
         "sha256": "73b5a9cc9e8048edef224a3f5e2d0002ea06112b6194e30e9400bf651c19c946",
         "size": 8721
       },
       "/js/ui.js": {
-        "sha256": "26d509847bfe87b72c8ff34e7b6fff62f7b83fbfa395580ea596c24fe338f929",
-        "size": 19854
+        "sha256": "941bfb5ad7d1b9d44411fa4fda40919082c00cb5988dc884aa94bea6a045a1cb",
+        "size": 20102
       },
       "/js/voice-worklet.js": {
         "sha256": "07785dc8b93e01eec5fef6b12cad8c5d75e0f8fbf039bbac844bd84a435292f1",
         "size": 1139
       },
       "/js/voice.js": {
-        "sha256": "837c56cef527a9b7ab1768569bb505eda743cea4b9322f8a4d80d3ac0fe09c92",
-        "size": 9540
+        "sha256": "4c37284bf5c85e579092addf5779a458b8ade4bda142b31e34642c6489027277",
+        "size": 9767
       },
       "/js/wick-model.js": {
-        "sha256": "7e24b0edbb826cf4b26e012ef6f11ac9e487c5ee79331e23b9f725d8f38f4222",
-        "size": 10226
+        "sha256": "03b37b83d60a29169e687f97ff8e74f2a4ba2f45f18d2f684efb36ab33c6bce5",
+        "size": 10256
       },
       "/js/wisps.js": {
         "sha256": "2a6a2654d8f6b9278f0b66d58d55a5b7e2fd0b9139f7dbfee6422bad04758695",
@@ -188,8 +192,8 @@
         "size": 299
       },
       "/meta.json": {
-        "sha256": "9ec8b64147d7ed09a70ceae9a76301b62aebe09a6cef6825a6053931d4bddc8c",
-        "size": 476
+        "sha256": "96c17a5af35a675c843cdb05f86a9e691c71a40ba7835dd736a0ad3a640fc4c8",
+        "size": 387
       },
       "/models/bond.glb": {
         "sha256": "246d9c1a09acd3f651ad3c24cb9d047057db8239c4b51c6038c1ffdc96a4dcb0",
@@ -280,12 +284,12 @@
         "size": 20459
       },
       "/shared/constants.js": {
-        "sha256": "358ac499730a7cfd3d36a97d68618b0eb60c49e956922818689499b53d2cacf8",
-        "size": 25143
+        "sha256": "f62e2fdaff629fb4de9ce7991044d4b2994b40de9cec354d39b7bb38779664cb",
+        "size": 26364
       },
       "/shared/directory.js": {
-        "sha256": "cf94e6ae2b5e7f6a04b86977d8959fbad297168278e255f12692535d3134670b",
-        "size": 9067
+        "sha256": "0958803b3b7976137d3e886cf4978f2d09052fa870006832b14eb4c2b5ebb155",
+        "size": 10070
       },
       "/shared/edition.js": {
         "sha256": "bf085ab85fdc0afc27f202c58e6d954c6cde7545b1e34dbcb7861a420c15b326",
@@ -308,12 +312,12 @@
         "size": 14369
       },
       "/shared/physics.js": {
-        "sha256": "ac29a2e80ccbcd67f84af4fd84f721a16729791f70f2d4b09fcc6037422d21ff",
-        "size": 14282
+        "sha256": "241d64224fa5c2896d424e236bd0a03c57723343d9778e188ebb1ea01a6ae46e",
+        "size": 15205
       },
       "/shared/protocol.js": {
-        "sha256": "17f2d07c948c082a17d7235a680b82fc319d2c6d927217b8cabb02fd2dc06eed",
-        "size": 1240
+        "sha256": "ce27ce8b9671c9730960b52a49da530618edff5a1f265696e6a661c026f0148b",
+        "size": 1262
       },
       "/shared/rng.js": {
         "sha256": "37a0fe7be5898ac55026193e1032863be9a124279ef12225e84028f4e09d5668",
@@ -441,6 +445,6 @@
       }
     }
   },
-  "sig": "sDbGAg260s+ZwbvkiDtmZGSPCKJ3c8elwYOnprW3sR2lnFkT+MdwpRs/bWZI8vqLnWyj/JKO1W4PkZXmq3nkDw==",
+  "sig": "babTLZSDVsDFpgGvqiL1S/hlWwdUHe7hI27x5Z/8N+QGfYNikObCDkxDE7YXMDenr5QZ1Ooj99N6nipxq3c4BA==",
   "kid": 0
 }
