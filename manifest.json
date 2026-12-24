@@ -1,10 +1,10 @@
 {
   "body": {
     "v": 1,
-    "issued": "2026-12-07T07:14:47.792Z",
-    "version": "2.0.2",
-    "build": "9a1830da5d",
-    "shell": 1,
+    "issued": "2026-12-24T05:38:34.246Z",
+    "version": "2.0.3",
+    "build": "8fb5036014",
+    "shell": 2,
     "downloadUrl": "https://tastelessbeast.itch.io/sixty-hertz",
     "files": {
       "/css/style.css": {
@@ -12,8 +12,8 @@
         "size": 42871
       },
       "/index.html": {
-        "sha256": "5b8616a310353b2206eca5a04226d10f5e10ce7e138d52f4b1e8861f316a58dc",
-        "size": 28092
+        "sha256": "7898913f196a175e59676c64f5c8bb4042e62e7b231995e56011a03fd33075bb",
+        "size": 28332
       },
       "/js/audio.js": {
         "sha256": "c1a0de3b53a0241326ddc8e89376c694e9655abfb650ea96bb2ac64332f86447",
@@ -96,8 +96,8 @@
         "size": 6187
       },
       "/js/main.js": {
-        "sha256": "75963f94ffe7ee6478a1640304b5f135ac92384361848169da2a83d69bc1c06c",
-        "size": 176731
+        "sha256": "260ac416f65740b83aad2b35181f60e6dc32962f7f856042a893469ab7a38bd7",
+        "size": 177949
       },
       "/js/mimic-worklet.js": {
         "sha256": "ab2a867806353c4d2fb2e28897b90576ef06e7cd8f8d8a3f557f27d42ba4f106",
@@ -164,8 +164,8 @@
         "size": 8721
       },
       "/js/ui.js": {
-        "sha256": "941bfb5ad7d1b9d44411fa4fda40919082c00cb5988dc884aa94bea6a045a1cb",
-        "size": 20102
+        "sha256": "eed23ddcbe4a62cb4a78a27471bdf25d4a25bc4698ce680b01ca061244398570",
+        "size": 20109
       },
       "/js/voice-worklet.js": {
         "sha256": "07785dc8b93e01eec5fef6b12cad8c5d75e0f8fbf039bbac844bd84a435292f1",
@@ -192,7 +192,7 @@
         "size": 299
       },
       "/meta.json": {
-        "sha256": "96c17a5af35a675c843cdb05f86a9e691c71a40ba7835dd736a0ad3a640fc4c8",
+        "sha256": "562aff8a2a2b32226f93fc3720aade9b1773b460b51efe8777097611d067e8e9",
         "size": 387
       },
       "/models/bond.glb": {
@@ -288,8 +288,8 @@
         "size": 26364
       },
       "/shared/directory.js": {
-        "sha256": "0958803b3b7976137d3e886cf4978f2d09052fa870006832b14eb4c2b5ebb155",
-        "size": 10070
+        "sha256": "8bf12edbd7216386027002ccb9d7203886f804f4e85595bb85d431dbac6d4796",
+        "size": 10769
       },
       "/shared/edition.js": {
         "sha256": "bf085ab85fdc0afc27f202c58e6d954c6cde7545b1e34dbcb7861a420c15b326",
@@ -300,8 +300,8 @@
         "size": 11482
       },
       "/shared/interact.js": {
-        "sha256": "9b8324b53df7b2ad5cc0b6a073eed5d546542f73afaa9f246a68353e36b9dd85",
-        "size": 9414
+        "sha256": "56792f8aeb5fe91b471bc14140291a80636b313b3995cf5c653c8109eb15b091",
+        "size": 9519
       },
       "/shared/loot.js": {
         "sha256": "744b22e5258003c8747f86df9cd4e3cb945815c7c546d24e8964720f51d30843",
@@ -445,6 +445,6 @@
       }
     }
   },
-  "sig": "babTLZSDVsDFpgGvqiL1S/hlWwdUHe7hI27x5Z/8N+QGfYNikObCDkxDE7YXMDenr5QZ1Ooj99N6nipxq3c4BA==",
+  "sig": "E1f78h/MODP4DeA9tfGGD/qj/Cmnf17aojsfsBcB35OcKlt7D0Sfi+Li0XQS4iO94q9wvpMh/JoeVRA9qfhlDQ==",
   "kid": 0
 }
